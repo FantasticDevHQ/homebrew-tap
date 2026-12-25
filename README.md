@@ -39,7 +39,7 @@ brew install fantasticdevhq/tap/finch
 
 ## Checks
 
-GitHub Actions schedules formula syntax and whitespace checks on UbiCloud Linux using `ubicloud-standard-2-ubuntu-2404`. Run `ruby -c Formula/finch.rb` locally. These checks validate Ruby syntax; they do not install or audit bottles on macOS.
+GitHub Actions schedules formula syntax and whitespace checks on GitHub-hosted Linux using `ubuntu-24.04`. Run `ruby -c Formula/finch.rb` locally. These checks validate Ruby syntax; they do not install or audit bottles on macOS.
 
 ## Contributing
 
